@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard – PSM Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="dashboard">
+    <!-- DASHBOARD HEADER -->
+    <div class="dashboard-header">
+      <div class="container">
+        <a href="index.html" class="logo" style="gap:8px;">
+          <img src="https://www.pakistanschool.edu.om/wp-content/uploads/2025/11/logo_psm_light.png" alt="PSM" style="height:32px;">
+          <div class="logo-text">
+            <h1 style="font-size:0.9rem;">PSM Portal</h1>
+          </div>
+        </a>
+        <div class="dash-user">
+          <div class="dash-avatar" id="dashAvatar">U</div>
+          <div class="dash-user-info">
+            <h4 id="dashName">User</h4>
+            <span id="dashRole">Student</span>
+          </div>
+          <a href="#" class="dash-logout" id="logoutBtn" data-magnetic data-ripple style="margin-left:16px;"><i class="fas fa-sign-out-alt"></i> Logout</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- DASHBOARD BODY -->
+    <div class="dash-body">
+      <div class="container">
+        <div class="dash-welcome">
+          <h2 id="dashWelcome">Welcome back</h2>
+          <p>Here's an overview of your school activity.</p>
+        </div>
+
+        <!-- STATS CARDS -->
+        <div class="dash-grid">
+          <div class="dash-card blue" data-hover="lift">
+            <div class="dash-card-header">
+              <h4>Current GPA</h4>
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="dash-card-value">3.7</div>
+            <div class="dash-card-change"><i class="fas fa-arrow-up"></i> +0.2 from last term</div>
+          </div>
+          <div class="dash-card gold" data-hover="lift">
+            <div class="dash-card-header">
+              <h4>Attendance</h4>
+              <i class="fas fa-calendar-check"></i>
+            </div>
+            <div class="dash-card-value">94%</div>
+            <div class="dash-card-change"><i class="fas fa-check-circle"></i> Above school average</div>
+          </div>
+          <div class="dash-card teal" data-hover="lift">
+            <div class="dash-card-header">
+              <h4>Upcoming Events</h4>
+              <i class="fas fa-bell"></i>
+            </div>
+            <div class="dash-card-value">3</div>
+            <div class="dash-card-change">Next: Science Exhibition on Jul 10</div>
+          </div>
+          <div class="dash-card purple" data-hover="lift">
+            <div class="dash-card-header">
+              <h4>Assignments Due</h4>
+              <i class="fas fa-tasks"></i>
+            </div>
+            <div class="dash-card-value">2</div>
+            <div class="dash-card-change">See the Grades tab for details</div>
+          </div>
+        </div>
+
+        <!-- TABS -->
+        <div class="dash-tabs">
+          <button class="dash-tab active" data-tab="grades">Grades</button>
+          <button class="dash-tab" data-tab="attendance">Attendance</button>
+          <button class="dash-tab" data-tab="calendar">Calendar</button>
+        </div>
+
+        <!-- GRADES PANEL -->
+        <div class="dash-panel active" id="panel-grades">
+          <div class="dash-card" style="padding:0;overflow:hidden;">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Subject</th>
+                    <th>Grade</th>
+                    <th>Status</th>
+                    <th>Teacher</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Mathematics</td><td>A</td><td><span class="badge badge-green">Excellent</span></td><td>Mr. Ahmed</td></tr>
+                  <tr><td>English Language</td><td>B+</td><td><span class="badge badge-blue">Good</span></td><td>Ms. Fatima</td></tr>
+                  <tr><td>Science</td><td>A-</td><td><span class="badge badge-green">Excellent</span></td><td>Mr. Khan</td></tr>
+                  <tr><td>Urdu</td><td>B</td><td><span class="badge badge-yellow">Satisfactory</span></td><td>Ms. Ali</td></tr>
+                  <tr><td>Islamic Studies</td><td>A</td><td><span class="badge badge-green">Excellent</span></td><td>Mr. Hassan</td></tr>
+                  <tr><td>Computer Science</td><td>B+</td><td><span class="badge badge-blue">Good</span></td><td>Mr. Zaid</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- ATTENDANCE PANEL -->
+        <div class="dash-panel" id="panel-attendance">
+          <div class="dash-card" style="padding:0;overflow:hidden;">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Month</th>
+                    <th>Days Present</th>
+                    <th>Days Absent</th>
+                    <th>Percentage</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>January 2026</td><td>21</td><td>1</td><td>95%</td><td><span class="badge badge-green">Excellent</span></td></tr>
+                  <tr><td>February 2026</td><td>19</td><td>2</td><td>90%</td><td><span class="badge badge-blue">Good</span></td></tr>
+                  <tr><td>March 2026</td><td>20</td><td>2</td><td>91%</td><td><span class="badge badge-blue">Good</span></td></tr>
+                  <tr><td>April 2026</td><td>18</td><td>1</td><td>95%</td><td><span class="badge badge-green">Excellent</span></td></tr>
+                  <tr><td>May 2026</td><td>22</td><td>0</td><td>100%</td><td><span class="badge badge-green">Excellent</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- CALENDAR PANEL -->
+        <div class="dash-panel" id="panel-calendar">
+          <div class="dash-card">
+            <div class="calendar-container">
+              <div class="calendar-header">
+                <h3 id="calMonth">July</h3>
+                <div class="calendar-nav">
+                  <button id="calPrev" aria-label="Previous month"><i class="fas fa-chevron-left"></i></button>
+                  <span style="font-size:1.1rem;font-weight:500;color:var(--text);min-width:60px;text-align:center;" id="calYear">2026</span>
+                  <button id="calNext" aria-label="Next month"><i class="fas fa-chevron-right"></i></button>
+                </div>
+              </div>
+              <div class="calendar-grid">
+                <div class="cal-day-header">Sun</div>
+                <div class="cal-day-header">Mon</div>
+                <div class="cal-day-header">Tue</div>
+                <div class="cal-day-header">Wed</div>
+                <div class="cal-day-header">Thu</div>
+                <div class="cal-day-header">Fri</div>
+                <div class="cal-day-header">Sat</div>
+                <div id="calGridBody" style="display:contents;"></div>
+              </div>
+              <div class="cal-events" id="calEventsList">
+                <p style="color:var(--text-muted);font-size:0.85rem;">Select a day to view events</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
